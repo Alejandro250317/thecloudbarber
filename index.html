@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Cloud Barber · Puebla</title>
+<meta name="claude:search" content="Sitio web de muestra para una barbería tradicional en Puebla. Muestra servicios de corte con navaja y arreglo de barba, horario, dirección, calificación en Google y botones para llamar, escribir por WhatsApp y cómo llegar. Estilo de letrero clásico de barbería con poste rojo, blanco y azul.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Inter:wght@400;600;700&display=swap">
+<style>
+/* VOICE: orgulloso, de barrio, clásico pero limpio
+   IDEA: el letrero esmaltado de una barbería de toda la vida
+   PICTURE: poste de barbero girando junto a una silla de barbero bajo una nube
+   COLOUR and TYPE: rojo poste, azul marino profundo, blanco; Alfa Slab One + Inter
+   LAYOUT: portada a todo lo ancho, bandas de servicios, horario, visita y llamada final */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1424);--ink:light-dark(#111522,#eef1f8);--soft:light-dark(#5a6072,#a9b0c3);--red:#c8102e;--navy:light-dark(#13204a,#0a1020);--card:light-dark(#f3f5fa,#17203a);--line:light-dark(#dde2ee,#26304d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
+.b-red{background:var(--red);color:#fff}.b-ghost{border:2px solid currentColor}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:#fff3c4;color:#3d3300;font-size:13px;text-align:center;padding:8px 16px}
+nav{background:var(--navy);color:#fff;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px)}
+nav b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:20px;letter-spacing:.5px}
+nav div{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+nav div a{text-decoration:none;opacity:.9;padding:6px 0}
+</style>
+<div class="note">Sitio de muestra creado para The Cloud Barber. No es la página oficial del negocio.</div>
+<nav><b>The Cloud Barber</b><div><a href="#servicios">Servicios</a><a href="#horario">Horario</a><a href="#visita">Cómo llegar</a></div></nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,7vw,76px)}
+.hero h1 span{display:block;color:#ff5a6e;font-size:.5em;margin-top:10px}
+.hero p{font-size:17px;max-width:34em;color:#d4d9e8}
+.stars{display:flex;align-items:center;gap:10px;margin:18px 0 24px;font-weight:700}
+.stars i{color:#ffc93c;font-style:normal;letter-spacing:2px;font-size:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.art{position:relative;min-height:340px}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.stripe{animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:translateY(-60px)}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.art{min-height:260px;order:-1}}
+</style>
+<header class="band hero">
+  <div>
+    <h1>The Cloud Barber<span>Barbería tradicional en Puebla</span></h1>
+    <div class="stars"><i>★★★★★</i>4.8 · 471 opiniones en Google</div>
+    <p>Cortes con navaja y arreglo de barba de precisión, con productos de primera y atención a cada detalle. Ven con tiempo y sal como nuevo.</p>
+    <div class="cta">
+      <a class="btn b-red" href="https://wa.me/522226741153?text=Hola%2C%20quiero%20agendar%20una%20cita">Agenda por WhatsApp</a>
+      <a class="btn b-ghost" href="tel:+522226741153">Llamar 222 674 1153</a>
+    </div>
+  </div>
+  <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <clipPath id="pc"><rect x="62" y="60" width="44" height="200" rx="6"/></clipPath>
+        <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".0"/><stop offset=".35" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+        <linearGradient id="seat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2324a"/><stop offset="1" stop-color="#8f0b20"/></linearGradient>
+      </defs>
+      <g fill="#fff" opacity=".95">
+        <ellipse cx="270" cy="70" rx="70" ry="30"/><circle cx="235" cy="58" r="30"/><circle cx="290" cy="45" r="36"/><circle cx="325" cy="68" r="24"/>
+      </g>
+      <ellipse cx="220" cy="312" rx="170" ry="14" fill="#000" opacity=".3"/>
+      <rect x="56" y="40" width="56" height="22" rx="11" fill="#c9ced9"/>
+      <rect x="56" y="258" width="56" height="22" rx="11" fill="#c9ced9"/>
+      <rect x="80" y="280" width="8" height="30" fill="#c9ced9"/>
+      <g clip-path="url(#pc)">
+        <rect x="62" y="60" width="44" height="200" fill="#fff"/>
+        <g class="stripe">
+          <g id="st"><path d="M40 60 l80 -40 v20 l-80 40z" fill="#c8102e"/><path d="M40 90 l80 -40 v12 l-80 40z" fill="#1f4fbf"/></g>
+          <use href="#st" y="60"/><use href="#st" y="120"/><use href="#st" y="180"/><use href="#st" y="240"/><use href="#st" y="300"/>
+        </g>
+        <rect x="62" y="60" width="44" height="200" fill="url(#gl)"/>
+      </g>
+      <rect x="196" y="292" width="120" height="14" rx="7" fill="#9aa1b3"/>
+      <rect x="248" y="232" width="16" height="62" fill="#b5bccb"/>
+      <rect x="192" y="214" width="132" height="26" rx="8" fill="#6a7184"/>
+      <path d="M200 214 q-6 -70 18 -100 h80 q24 30 18 100z" fill="url(#seat)"/>
+      <rect x="214" y="96" width="88" height="22" rx="10" fill="#a10d24"/>
+      <rect x="176" y="176" width="40" height="12" rx="6" fill="#2b3550"/><rect x="300" y="176" width="40" height="12" rx="6" fill="#2b3550"/>
+      <path d="M210 250 h40 l-8 34 h-26z" fill="#2b3550"/>
+      <path d="M216 130 q4 -10 14 -12" stroke="#fff" stroke-opacity=".5" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+</header>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:24px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.svc h3{margin:0 0 6px;font-size:20px}
+.svc p{margin:0;color:var(--soft)}
+.lead{color:var(--soft);max-width:40em;margin:10px 0 0}
+</style>
+<section class="band" id="servicios"><div class="wrap">
+  <h2>Servicios</h2>
+  <p class="lead">Precios en barbería o por WhatsApp.</p>
+  <div class="svc">
+    <article><h3>Corte con navaja</h3><p>Desvanecidos limpios y acabados con navaja, a tu estilo.</p></article>
+    <article><h3>Arreglo de barba</h3><p>Perfilado de precisión para que tu barba se vea pareja y cuidada.</p></article>
+    <article><h3>Corte para niños</h3><p>Ambiente familiar: los peques también salen con buen corte.</p></article>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.hours{list-style:none;margin:20px 0 0;padding:0}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:17px}
+.hours li b{white-space:nowrap}
+.hours li.today{color:var(--red);font-weight:700}
+.perks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.perks li{background:var(--card);border-radius:14px;padding:14px 16px;border-inline-start:6px solid var(--red)}
+.alt{background:var(--card)}
+.alt .perks li{background:var(--bg)}
+</style>
+<section class="band alt" id="horario"><div class="wrap two">
+  <div>
+    <h2>Horario</h2>
+    <ul class="hours" id="hrs"></ul>
+  </div>
+  <div>
+    <h2>Antes de venir</h2>
+    <ul class="perks">
+      <li>Se recomienda agendar cita.</li>
+      <li>Estacionamiento gratis en el lugar y en la calle.</li>
+      <li>Aceptamos tarjeta de crédito y débito.</li>
+      <li>Ideal para venir con niños.</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.visit p{font-size:18px;margin:14px 0 22px}
+.visit .cta{gap:12px;display:flex;flex-wrap:wrap}
+.visit .b-ghost{color:var(--ink)}
+</style>
+<section class="band visit" id="visita"><div class="wrap">
+  <h2>Cómo llegar</h2>
+  <p>Av. 25 Ote. 1012, Antigua Francisco Villa,<br>72500 Puebla, Pue.</p>
+  <div class="cta">
+    <a class="btn b-red" href="https://www.google.com/maps/search/?api=1&query=The+Cloud+Barber+Av.+25+Ote.+1012+Puebla">Abrir en Google Maps</a>
+    <a class="btn b-ghost" href="tel:+522226741153">Tel. 222 674 1153</a>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--navy);color:#d4d9e8;text-align:center}
+footer h2{color:#fff;margin-bottom:18px}
+footer small{display:block;margin-top:26px;font-size:13px;opacity:.8}
+</style>
+<footer class="band">
+  <h2>¿Listo para tu próximo corte?</h2>
+  <a class="btn b-red" href="https://wa.me/522226741153?text=Hola%2C%20quiero%20agendar%20una%20cita">Escríbenos por WhatsApp</a>
+  <small>© The Cloud Barber · Puebla · Sitio de muestra</small>
+</footer>
+
+<script>
+{
+  const days=[["Lunes","10:00 – 20:00"],["Martes","10:00 – 20:00"],["Miércoles","10:00 – 20:00"],["Jueves","10:00 – 20:00"],["Viernes","10:00 – 20:00"],["Sábado","10:00 – 19:00"],["Domingo","Cerrado"]];
+  const t=(new Date().getDay()+6)%7;
+  document.getElementById('hrs').innerHTML=days.map((d,i)=>`<li class="${i===t?'today':''}"><span>${d[0]}${i===t?' · hoy':''}</span><b>${d[1]}</b></li>`).join('');
+}
+</script>
+</body>
+</html>
